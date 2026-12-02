@@ -580,22 +580,30 @@
     </div>
 
     <div class="latest-paper">
-      <span class="latest-paper-badge">Latest Paper</span>
-      <h2>Uncertainty-Gated Exploration Noise Suppresses Task Collapse in Online RL Fine-Tuning of a Flow-Matching Vision-Language-Action Policy</h2>
-      <div class="authors">Mehmet Turan Yardımcı, Yunus Emre Çoğurcu</div>
-      <div class="venue">arXiv preprint, September 2026 &middot; Under review &middot; Also submitted to the CoRL 2026 Workshop on Continually Self-Improving Robots (non-archival)</div>
+      <span class="latest-paper-badge">Latest Papers</span>
+      <h2>Venture: Long-Term Exploration with a Novelty Reward for Vision-Language-Action Policies</h2>
+      <div class="authors">Mehmet Turan Yardımcı</div>
+      <div class="venue">arXiv preprint, November 2026</div>
       <p class="abstract">
-        When a pretrained vision language action policy is fine tuned online with reinforcement learning, its
-        aggregate success can look healthy while individual tasks collapse. With SmolVLA on LIBERO-10, an
-        exploration noise controller that reallocates noise across task streams from novelty and critic ensemble
-        signals, without task labels, showed no pooled task collapse in any seed, against two of three seeds with
-        fixed noise and three of three with learned noise. The paper also measures that 96.02% of the action
-        expert's elements stay bit identical under the reference in place bfloat16 update, and releases the tools
-        used to measure task collapse.
+        Noise injected into action sampling only varies what a policy already does. Venture adds a small novelty
+        term to the reward of online RL, and lets three signals the VLA policy computes about itself (novelty,
+        competence, action entropy) set the scale of the sampling noise. Studied with GR00T N1.7 in simulation.
       </p>
       <div class="latest-paper-links">
-        <a href="https://arxiv.org/abs/2609.28838" target="_blank" rel="noopener">arXiv</a>
-        <a href="https://arxiv.org/pdf/2609.28838" target="_blank" rel="noopener">PDF</a>
+        <a href="https://arxiv.org/abs/2611.41235" target="_blank" rel="noopener">arXiv</a>
+        <a href="https://arxiv.org/pdf/2611.41235" target="_blank" rel="noopener">PDF</a>
+      </div>
+      <h2 style="margin-top:28px;">Heed: Obedience Reward and Written Memory for Vision-Language-Action Policies</h2>
+      <div class="authors">Mehmet Turan Yardımcı</div>
+      <div class="venue">arXiv preprint, November 2026</div>
+      <p class="abstract">
+        Some tasks need history that the current camera image does not show. Heed pairs an online RL reward for
+        following the instruction currently in the policy's input with notes that the vision-language model writes
+        as memory, and measures on GR00T N1.7 how far a policy follows text that changes during an episode.
+      </p>
+      <div class="latest-paper-links">
+        <a href="https://arxiv.org/abs/2611.41246" target="_blank" rel="noopener">arXiv</a>
+        <a href="https://arxiv.org/pdf/2611.41246" target="_blank" rel="noopener">PDF</a>
       </div>
     </div>
 
@@ -616,8 +624,7 @@
 
       <div class="disclaimer">
         No results are reported in that repository itself. It describes the machinery, what it trains, what it
-        weighs and how long it takes. Measurements from this line of work are in the preprint above,
-        arXiv 2609.28838.
+        weighs and how long it takes. Measurements from this line of work are in arXiv 2609.28838.
       </div>
 
       <div class="feat-desc">
@@ -868,6 +875,24 @@
 
     <section>
       <h2>Publications</h2>
+
+      <div class="pub-item">
+        <div class="title">Venture: Long-Term Exploration with a Novelty Reward for Vision-Language-Action Policies</div>
+        <div class="authors">Yardımcı, M.T.</div>
+        <div class="venue">arXiv preprint, November 2026</div>
+        <div class="pub-links">
+          <a href="https://arxiv.org/abs/2611.41235" target="_blank" rel="noopener">arXiv:2611.41235</a>
+        </div>
+      </div>
+
+      <div class="pub-item">
+        <div class="title">Heed: Obedience Reward and Written Memory for Vision-Language-Action Policies</div>
+        <div class="authors">Yardımcı, M.T.</div>
+        <div class="venue">arXiv preprint, November 2026</div>
+        <div class="pub-links">
+          <a href="https://arxiv.org/abs/2611.41246" target="_blank" rel="noopener">arXiv:2611.41246</a>
+        </div>
+      </div>
 
       <div class="pub-item">
         <div class="title">Uncertainty-Gated Exploration Noise Suppresses Task Collapse in Online RL Fine-Tuning of a Flow-Matching Vision-Language-Action Policy</div>
