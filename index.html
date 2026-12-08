@@ -580,8 +580,21 @@
     </div>
 
     <div class="latest-paper">
-      <span class="latest-paper-badge">Latest Papers</span>
-      <h2>Venture: Long-Term Exploration with a Novelty Reward for Vision-Language-Action Policies</h2>
+      <span class="latest-paper-badge">Preprints</span>
+      <h2>Uncertainty-Gated Exploration Noise Suppresses Task Collapse in Online RL Fine-Tuning of a Flow-Matching Vision-Language-Action Policy</h2>
+      <div class="authors">Mehmet Turan Yardımcı, Yunus Emre Çoğurcu</div>
+      <div class="venue">arXiv preprint, September 2026</div>
+      <p class="abstract">
+        Continued online RL fine tuning of a pretrained VLA policy can wreck individual tasks while the average
+        success still looks fine. With SmolVLA trained by PPO on LIBERO-10, the paper compares fixed exploration
+        noise, a learned noise network and an uncertainty gated noise controller; in these runs only the controller
+        avoided task collapse in all three seeds.
+      </p>
+      <div class="latest-paper-links">
+        <a href="https://arxiv.org/abs/2609.28838" target="_blank" rel="noopener">arXiv</a>
+        <a href="https://arxiv.org/pdf/2609.28838" target="_blank" rel="noopener">PDF</a>
+      </div>
+      <h2 style="margin-top:28px;">Venture: Long-Term Exploration with a Novelty Reward for Vision-Language-Action Policies</h2>
       <div class="authors">Mehmet Turan Yardımcı</div>
       <div class="venue">arXiv preprint, November 2026</div>
       <p class="abstract">
@@ -604,6 +617,19 @@
       <div class="latest-paper-links">
         <a href="https://arxiv.org/abs/2611.41246" target="_blank" rel="noopener">arXiv</a>
         <a href="https://arxiv.org/pdf/2611.41246" target="_blank" rel="noopener">PDF</a>
+      </div>
+      <h2 style="margin-top:28px;">GrowMoE: A Growing Mixture of Experts for Lifelong Reinforcement Learning of Vision-Language-Action Policies</h2>
+      <div class="authors">Mehmet Turan Yardımcı</div>
+      <div class="venue">arXiv preprint, December 2026</div>
+      <p class="abstract">
+        A policy of fixed size eventually runs out of room, and new tasks get written over old ones. GrowMoE adds
+        small routed experts next to the feed-forward layers of the VLA action head, trained by online RL with no
+        task labels, and adds a new expert when the policy's own signals stay unsure for long. A new expert starts
+        at zero output, so growth leaves the policy's behaviour unchanged. Studied with GR00T N1.7 in simulation.
+      </p>
+      <div class="latest-paper-links">
+        <a href="https://arxiv.org/abs/2612.08445" target="_blank" rel="noopener">arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.08445" target="_blank" rel="noopener">PDF</a>
       </div>
     </div>
 
@@ -891,6 +917,15 @@
         <div class="venue">arXiv preprint, November 2026</div>
         <div class="pub-links">
           <a href="https://arxiv.org/abs/2611.41246" target="_blank" rel="noopener">arXiv:2611.41246</a>
+        </div>
+      </div>
+
+      <div class="pub-item">
+        <div class="title">GrowMoE: A Growing Mixture of Experts for Lifelong Reinforcement Learning of Vision-Language-Action Policies</div>
+        <div class="authors">Yardımcı, M.T.</div>
+        <div class="venue">arXiv preprint, December 2026</div>
+        <div class="pub-links">
+          <a href="https://arxiv.org/abs/2612.08445" target="_blank" rel="noopener">arXiv:2612.08445</a>
         </div>
       </div>
 
